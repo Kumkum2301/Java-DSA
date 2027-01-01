@@ -45,6 +45,45 @@ import java.util.Scanner;
     //         System.out.println(getGreater(a, b));
     //     }
     // }
+    // Write a function that takes in the radius as input and returns the circumference of a circle----------------------
+        // public class Eightthclass {
+        //     public static double getCircumference (double radius) {
+        //         return 2 * 3.14 * radius;
+        //     }
+        //     public static void main(String[] args) {
+        //         Scanner sc = new Scanner (System.in);
+        //         double r = sc.nextDouble();
+        //         System.out.println(getCircumference(r));
+        //     }
+        // }
+
+// Write a function that takes in the length and breadth as input and returns the area of a rectangle.----------------------
+        // public class Eightthclass {
+        //     public static int getArea (int length, int breadth) {
+        //         return length * breadth;
+        //     }
+        //     public static void main(String[] args) {
+        //         Scanner sc = new Scanner (System.in);
+        //         int l = sc.nextInt();
+        //         int b = sc.nextInt();
+        //         System.out.println(getArea(l, b));
+        //     }
+        // }
+// Write a function that takes in age as input and returns if that person is eligible to vote or not. A person of age > 18 is eligible to vote--
+        // public class Eightthclass {
+        //     public static boolean isElligible (int age) {
+        //         if (age > 18) {
+        //             return true;
+        //         }
+        //         return false;
+        //     }
+        //     public static void main (String args[]) {
+        //         Scanner sc = new Scanner (System.in);
+        //         int age = sc.nextInt();
+        //         System .out .println(isElligible(age));
+        //     }
+        // }
+    
 
 
 
